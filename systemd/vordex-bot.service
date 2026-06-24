@@ -1,0 +1,36 @@
+[Unit]
+Description=VordexFX Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=vordex
+Group=vordex
+WorkingDirectory=/opt/vordex
+EnvironmentFile=/opt/vordex/.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+UMask=0077
+ExecStartPre=/opt/vordex/.venv/bin/python /opt/vordex/scripts/preflight.py --quiet
+ExecStart=/opt/vordex/.venv/bin/python /opt/vordex/bot.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+SystemCallArchitectures=native
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/vordex/data /opt/vordex/logs
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
+filterwarnings = [
+  "ignore:If 'per_message=False'.*:telegram.warnings.PTBUserWarning",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 140
+exclude = ["data", "logs", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,127 @@
+{
+  "schema_version": 9,
+  "users": {},
+  "vip_settings": {
+    "price": 150000,
+    "card_number": "",
+    "owner_name": "",
+    "duration_days": 30
+  },
+  "vip_users": {},
+  "vip_orders": [],
+  "discount_codes": {},
+  "discount_history": [],
+  "user_points": {},
+  "user_referrals": {},
+  "reward_requests": [],
+  "user_rewards": [],
+  "price_alerts": [],
+  "user_bans": {},
+  "broadcasts": [],
+  "lessons": [],
+  "faq": [],
+  "tickets": [],
+  "contests": [],
+  "chart_contest": {},
+  "candle_contest": {},
+  "contest_history": [],
+  "missions": [
+    {
+      "id": 1,
+      "title": "استفاده از ماشین‌حساب ریسک",
+      "reward": 5,
+      "event": "risk_calculator"
+    },
+    {
+      "id": 2,
+      "title": "شرکت در مسابقه چارت",
+      "reward": 5,
+      "event": "join_chart_contest"
+    },
+    {
+      "id": 3,
+      "title": "برنده‌شدن در مسابقه",
+      "reward": 10,
+      "event": "win_contest"
+    }
+  ],
+  "user_missions": {},
+  "signals": [],
+  "admin_logs": [],
+  "settings": {
+    "rewardItems": [
+      {
+        "id": 1,
+        "name": "کد تخفیف ۱۰٪ اشتراک",
+        "points": 60,
+        "discountPct": 10
+      },
+      {
+        "id": 2,
+        "name": "کد تخفیف ۲۰٪ اشتراک",
+        "points": 120,
+        "discountPct": 20
+      },
+      {
+        "id": 3,
+        "name": "کد تخفیف ۳۰٪ اشتراک",
+        "points": 180,
+        "discountPct": 30
+      },
+      {
+        "id": 4,
+        "name": "کد تخفیف ۴۰٪ اشتراک",
+        "points": 240,
+        "discountPct": 40
+      },
+      {
+        "id": 5,
+        "name": "کد تخفیف ۵۰٪ اشتراک",
+        "points": 300,
+        "discountPct": 50
+      },
+      {
+        "id": 6,
+        "name": "بررسی سبک معاملاتی",
+        "points": 30,
+        "discountPct": 0
+      }
+    ],
+    "levels": [
+      {
+        "name": "🥉 برنزی",
+        "minPoints": 0
+      },
+      {
+        "name": "🥈 نقره‌ای",
+        "minPoints": 100
+      },
+      {
+        "name": "🥇 طلایی",
+        "minPoints": 200
+      },
+      {
+        "name": "💎 الماسی",
+        "minPoints": 500
+      }
+    ],
+    "contestRewards": {
+      "price": 5,
+      "chart": 5,
+      "candle1": 5,
+      "candle2": 3,
+      "candle3": 1
+    }
+  },
+  "next_ids": {
+    "lesson": 1,
+    "mission": 4,
+    "reward_request": 1,
+    "faq": 1,
+    "ticket": 1,
+    "user_reward": 1,
+    "price_alert": 1,
+    "signal": 1
+  },
+  "delegated_admins": {}
+}

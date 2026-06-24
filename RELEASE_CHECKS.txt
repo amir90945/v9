@@ -1,0 +1,17 @@
+VordexFX PRO Bot v3.5.0 release checks
+
+[PASS] 95 automated tests
+[PASS] Ruff static analysis
+[PASS] Bandit application security scan
+[PASS] Python compileall
+[PASS] Offline preflight
+[PASS] Database migration regression tests
+[PASS] Reward ledger and configurable reward points
+[PASS] Personal price alerts and USDT-to-toman conversion
+[PASS] Admin search, points, bans, broadcasts and CSV exports
+[PASS] Role-based limited admin permissions for signals and education
+[PASS] Random discount distribution
+[PASS] Signal metadata, result tracking and per-channel statistics
+[PASS] BUY/SELL/10-TP image generation
+
+Online Telegram/Railway checks require production credentials and channel permissions.

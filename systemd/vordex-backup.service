@@ -1,0 +1,25 @@
+[Unit]
+Description=VordexFX database backup
+After=vordex-bot.service
+
+[Service]
+Type=oneshot
+User=vordex
+Group=vordex
+WorkingDirectory=/opt/vordex
+EnvironmentFile=/opt/vordex/.env
+ExecStart=/opt/vordex/.venv/bin/python /opt/vordex/scripts/backup.py
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+SystemCallArchitectures=native
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/vordex/data /opt/vordex/logs
